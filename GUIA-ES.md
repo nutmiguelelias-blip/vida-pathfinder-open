@@ -1,10 +1,16 @@
 # Búsqueda de cortes abruptos en ráfagas gamma y ecos en ondas gravitacionales
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603128.svg)](https://doi.org/10.5281/zenodo.25603128) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422)
+
 **Pruebas observacionales y verificación formal en Lean 4 (`VIDA Pathfinder & Quantum`, v1.0.0)**
 
-**Autor:** Miguel Elías Flores — Investigador aficionado independiente, México  
+**Autor:** Miguel Elías Flores — Investigador aficionado independiente, México ([ORCID: 0009-0006-6405-8422](https://orcid.org/0009-0006-6405-8422))  
+**DOI Zenodo `v1.0.0`:** [`10.5281/zenodo.25603128`](https://doi.org/10.5281/zenodo.25603128) | **DOI Conceptual (todas las versiones):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)  
 **Veredicto global:** `NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO` (**0 candidatos confirmados**)  
 **Guía en inglés:** [README.md](README.md)
+
+## Nota de metadatos posterior a `v1.0.0`
+El identificador ORCID (`0009-0006-6405-8422`) y las insignias/identificadores DOI de Zenodo se añadieron a `main` tras archivarse `v1.0.0` como registro Zenodo `25603128`. No se modificaron pruebas Lean 4, código científico, tablas, auditorías ni videos; la etiqueta `v1.0.0` permanece fijada al commit original (`2caf491b`).
 
 ## Qué contiene este paquete abierto
 - **19 módulos Lean 4 (`v4.37.0-rc1`)** con **168 declaraciones auditadas + 3 ejemplos (`0 sorryAx`)** y sus registros `#print axioms` (`--compile-lean` recompila en vivo `13/19` módulos = `97/168` declaraciones catalogadas + `3` ejemplos; los `19/19` tienen registros archivados).

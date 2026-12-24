@@ -5,7 +5,15 @@ type: software
 authors:
   - family-names: "Flores"
     given-names: "Miguel Elías"
+    orcid: "https://orcid.org/0009-0006-6405-8422"
     affiliation: "Independent amateur researcher, Mexico"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25603128"
+    description: "Zenodo v1.0.0 release archive"
+  - type: doi
+    value: "10.5281/zenodo.25603127"
+    description: "Zenodo concept DOI for all versions"
 license-url: "https://github.com/the-shop/mitnc/blob/main/LICENSE"
 version: "1.0.0"
 date-released: "2026-12-24"

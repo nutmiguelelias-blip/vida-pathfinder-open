@@ -1,11 +1,19 @@
 # Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603128.svg)](https://doi.org/10.5281/zenodo.25603128) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422)
+
 **Observational Tests and Formal Verification in Lean 4 (`VIDA Pathfinder & Quantum`, v1.0.0)**
 
-**Author:** Miguel Elías Flores — Independent amateur researcher, Mexico  
+**Author:** Miguel Elías Flores — Independent amateur researcher, Mexico ([ORCID: 0009-0006-6405-8422](https://orcid.org/0009-0006-6405-8422))  
+**Zenodo `v1.0.0` DOI:** [`10.5281/zenodo.25603128`](https://doi.org/10.5281/zenodo.25603128) | **Concept DOI (all versions):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)  
 **Global verdict:** `NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO` (**0 confirmed white-hole candidates**)  
 **License (original work):** `LicenseRef-MITNC-1.0` (see `LICENSE` and `THIRD-PARTY-NOTICES.md`)  
 **Spanish guide:** [GUIA-ES.md](GUIA-ES.md)
+
+> **Post-v1.0.0 Metadata Note:** The ORCID (`0009-0006-6405-8422`) and Zenodo DOI badges/identifiers
+> were added to `main` after `v1.0.0` was archived as Zenodo record `25603128`. No Lean 4 proofs,
+> scientific code, datasets, audit logs, or video binaries were modified; the `v1.0.0` tag remains
+> pinned to the original release commit (`2caf491b`).
 
 > **Independent replication, critical review, and counterexamples are welcome.**  
 > No institutional endorsement by ISAS/JAXA, NASA, UKSSDC, Ioffe Institute, LVK/GWOSC, or NIST is implied.
