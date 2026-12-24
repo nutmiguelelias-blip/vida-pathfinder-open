@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4"
-message: "If you audit, replicate, or cite these null bounds, blind-box protocols, or Lean 4 theorems, please cite this release. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE); third-party components retain their own licenses."
+message: "If you audit, replicate, or cite these null bounds, blind-box protocols, or Lean 4 theorems, please cite v1.0.1. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE); third-party components retain their own licenses."
 type: software
 authors:
   - family-names: "Flores"
@@ -15,9 +15,10 @@ identifiers:
     value: "10.5281/zenodo.25603127"
     description: "Zenodo concept DOI for all versions"
 license-url: "https://github.com/the-shop/mitnc/blob/main/LICENSE"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-24"
 keywords:
+  - VIDA-Open-Science-Series
   - gamma-ray-bursts
   - gravitational-waves
   - lean4
