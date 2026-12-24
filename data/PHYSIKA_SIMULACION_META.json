@@ -1,0 +1,19 @@
+{
+  "motor": "Physika 0.2.0 (Jolt 5.7.0)",
+  "advertencia": "Maqueta cinematica clasica de cuerpos rigidos; no resuelve relatividad general ni mecanica cuantica.",
+  "fps": 24,
+  "cuadros_totales": 720,
+  "duracion_s": 30.0,
+  "archivo_npz": "trayectorias_physika_30s.npz",
+  "bytes_npz": 158323,
+  "sha256_npz": "6edfd786bef7c8d798ee1cd7a717c009d083a0182aea1b95b85d09b395e17ba8",
+  "controles_fisicos_maqueta": {
+    "act1_sondas_salientes": 32,
+    "act1_sondas_exteriores_rebotadas": "18/18",
+    "act1_radio_min_exterior_m": 2.295825719833374,
+    "act3_rotores_cuaterniones": 28,
+    "act4_cambios_sentido_cavidad": 29,
+    "act4_max_dx_final_absorcion_gr_m": 0.0,
+    "act5_nodos_suites": 21
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-24",
+  "description": "Open, reproducible release of the VIDA Pathfinder & Quantum independent research program (Miguel Elías Flores, Mexico). Contains 19 Lean 4 (v4.37.0-rc1) modules comprising 168 axiom-audited declarations plus 3 examples (0 sorryAx; 13/19 modules covering 97/168 catalogued declarations + 3 examples live-recompiled cleanly, all 19/19 with archived axiom logs), 42 evaluation entries in MATRIZ_HIPOTESIS_V3.csv (24 CUMPLE-family, 12 FALLA-family, 4 indeterminate/inconclusive/NA, 1 pending review, 1 corrected), a pure-Python read-only adapter specification for ISAS/JAXA python-atFunctions, reduced archival tables from Fermi/GBM, Swift/BAT, Swift/XRT, Konus-Wind, Suzaku/WAM, and LVK/GWOSC GWTC strain searches, an autonomous verification script, independent mathematical/visual audit reports, and two 30-second companion visualizations (16:9 v4 overview and 9:16 vertical Reel mastered with HZV v2.0.0, Apache-2.0, lossy delivery reported honestly) generated with Physika 0.2.0 rigid-body kinematics as an illustrative mechanical analogy. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE) with explicit party exclusions; third-party components retain their own licenses (including HZV v2.0.0 Apache-2.0). Result: zero confirmed white-hole candidates (global verdict: indeterminate / consistent with ordinary astrophysics and GR).",
+  "creators": [
+    {
+      "name": "Flores, Miguel Elías",
+      "affiliation": "Independent amateur researcher, Mexico"
+    }
+  ],
+  "keywords": [
+    "gamma-ray bursts",
+    "gravitational waves",
+    "Lean 4",
+    "formal verification",
+    "reproducible research",
+    "null results",
+    "GWOSC",
+    "atFunctions"
+  ],
+  "license": "other-open",
+  "access_right": "open",
+  "language": "eng"
+}

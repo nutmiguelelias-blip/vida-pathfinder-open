@@ -1,0 +1,75 @@
+{
+  "utc": "2026-12-23T23:18:56.642557+00:00",
+  "total_entradas_abiertas": 202,
+  "v1_documentos_verificados": 98,
+  "nuevos_archivos_abiertos": 104,
+  "total_teoremas_lean_437": 168,
+  "total_ejemplos_lean_437": 3,
+  "n_pruebas_matriz": 42,
+  "n_correcciones_conservadas": 9,
+  "correcciones": [
+    {
+      "campana": "VIDA-Cielo",
+      "ref": "CORRECCION-METODO-04",
+      "resumen": "Fluencia por incrementos en lugar de sumar acumulados."
+    },
+    {
+      "campana": "VIDA-Pathfinder-T052",
+      "ref": "RECTIFICACION-HSC",
+      "resumen": "Rectificación de imagen y separación del centro de brillo (166,5 mas)."
+    },
+    {
+      "campana": "VIDA-Metaanalisis-blanco",
+      "ref": "fibra-v2 / Polvo.lean",
+      "resumen": "Tolerancia 1e-8 nm en emparejamiento de picos de fibra; descartado valor 10 erróneo en derivada LTB (-13/11)."
+    },
+    {
+      "campana": "VIDA-Pathfinder-emisor",
+      "ref": "D01/D02 (Codex)",
+      "resumen": "2 llamaradas omitidas (None->0) en GRB 191031C anuladas; 20 000 permutaciones de cierres XRT (media 2412/51)."
+    },
+    {
+      "campana": "VIDA-Pathfinder-corte-triple-01",
+      "ref": "INC-001..004",
+      "resumen": "KeyError en salidas tempranas; cabecera de 4 líneas Konus Text2; 5/13 saltos 4x y 2/13 huecos de telemetría derrotados."
+    },
+    {
+      "campana": "VIDA-Pathfinder-nivel45-01",
+      "ref": "INC-N45-01..02",
+      "resumen": "Falso positivo de filtro de salida en Opus ante latín clásico resuelto en -v2; caída de C: a 17,9 MiB resuelta limpiando %TEMP%; 116/131 N4 por etiquetas vacías."
+    },
+    {
+      "campana": "VIDA-Pathfinder-asimetria-konus-01",
+      "ref": "ENUM cerrado + GRB140521A",
+      "resumen": "Vocabulario cerrado de 5 clases en K1/K2 para eliminar divergencias de nombres; autopsia documental de GRB140521A."
+    },
+    {
+      "campana": "VIDA-Pathfinder-ecos-gw-01",
+      "ref": "ENMIENDA v2 + thm 3",
+      "resumen": "Blanqueo dual Parseval (35-950 Hz), pasa-altas 20 Hz en controles off-source y contraejemplo formal gamma=0, K>=1."
+    },
+    {
+      "campana": "VIDA-Pathfinder-ecos-gw-02",
+      "ref": "INC-5C-01..03",
+      "resumen": "Desfase 2PN en binarias ligeras (H_5C_2 FALLA); alerta mono-detector L1 en GW190521 (46.3% del pico Lam=1580); pila debil N=4 pico correcto (580) pero p=0.0195 > 1e-3 (H_5C_4 FALLA)."
+    }
+  ],
+  "cifras_clave": {
+    "meta1_diff_pp": 72.52766428618544,
+    "corte_triple_candidatos": 0,
+    "corte_triple_evaluados": 127,
+    "corte_triple_sincronia_tau": "70/70",
+    "nivel4_grb_cortos_vs_largos_p": 3.76e-12,
+    "nivel5_bbh_hawking_ok": "339/339",
+    "nivel5_rho_s_chi_eta": 0.2246,
+    "asimetria_konus_fred_diff_pp": 75.56410256410257,
+    "asimetria_konus_consenso": "354/367",
+    "ecos_gw_01_reales_cand": "0/16 (8 GR, 8 indet.)",
+    "ecos_gw_01_cp95_medibles": "31.23%",
+    "ecos_gw_01_inyecciones": "8/8",
+    "ecos_gw_02_union_medibles_5b_5c": "10/16",
+    "ecos_gw_02_p_stack_real": 0.015,
+    "ecos_gw_02_gw190521_l1_pct": 46.3
+  },
+  "dictamen_global": "NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO"
+}

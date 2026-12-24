@@ -1,0 +1,13 @@
+Archivo outputs\VIDA-Pathfinder-tercero\lean\Interpolado.lean
+SHA-256 668890656c357fffad6846b4e427e3e93c3a7b149eae1825609e9be758a408fd
+Auditor <PROJECT_ROOT>
+SHA-256 auditor 5c00f20c13d350fe77896a01509f01faffae75e0703355fc1ad664a0d1e5785a
+LEAN_NUM_THREADS=1
+LEAN_PATH=<LEAN_MATHLIB_DIR>
+Comando python -I -B -X utf8 <PROJECT_ROOT> outputs\VIDA-Pathfinder-tercero\lean\Interpolado.lean --lean <LEAN_TOOLCHAIN>
+Salida 0
+
+OK 1/3: 0 palabras prohibidas fuera de comentarios.
+Compilando outputs\VIDA-Pathfinder-tercero\lean\Interpolado.lean con <LEAN_TOOLCHAIN> ...
+OK 2/3: compilación limpia (código 0).
+OK 3/3: 11 declaraciones `#print axioms` verificadas; todas dentro de ['Classical.choice', 'Quot.sound', 'propext'].

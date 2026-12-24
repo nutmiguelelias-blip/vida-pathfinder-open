@@ -1,0 +1,50 @@
+1
+00:00:00,000 --> 00:00:03,000
+¿Qué huellas dejaría
+un agujero blanco?
+
+2
+00:00:03,000 --> 00:00:06,000
+En Vaidya saliente la luz escapa.
+Un aviso exterior no entra.
+
+3
+00:00:06,000 --> 00:00:09,250
+127 ráfagas con elevación > 5°.
+Ningún corte abrupto sostenido.
+
+4
+00:00:09,250 --> 00:00:12,500
+70/70 controles favorecen
+la demora geométrica.
+
+5
+00:00:12,500 --> 00:00:15,500
+En Swift/XRT, 49/55 ráfagas persisten
+más de 10³ s en rayos X.
+
+6
+00:00:15,500 --> 00:00:18,500
+En otra población, 339/339 BBH cumplen
+ρ < 1 y χ_crit ≥ 0,85.
+
+7
+00:00:18,500 --> 00:00:21,500
+En 16 fusiones reales no se encontró
+ningún eco bilateral.
+
+8
+00:00:21,500 --> 00:00:24,500
+Se recuperaron 8/8 inyecciones en 5B
+y 5/8 fuertes en 5C.
+
+9
+00:00:24,500 --> 00:00:27,250
+42 hipótesis. 168 declaraciones
+en Lean 4. Revisión abierta.
+
+10
+00:00:27,250 --> 00:00:30,000
+Resultado indeterminado.
+0 agujeros blancos confirmados.
+

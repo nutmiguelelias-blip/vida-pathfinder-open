@@ -1,0 +1,4 @@
+OK 1/3: 0 palabras prohibidas fuera de comentarios.
+Compilando VidaQuantum.lean con <LEAN_TOOLCHAIN> ...
+OK 2/3: compilación limpia (código 0).
+OK 3/3: 4 declaraciones `#print axioms` verificadas; todas dentro de ['Classical.choice', 'Quot.sound', 'propext'].

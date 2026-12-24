@@ -1,0 +1,43 @@
+campana,prueba,etiqueta_epistemica,veredicto,evidencia_resumen
+VIDA-Metaanalisis-blanco (v1),"Forma vs maximo tardio (3 misiones, ±300s)",MEDIDO,CUMPLE,+72.53 pp (n=3381; 154 pares S/F)
+VIDA-Metaanalisis-blanco (v1),GRB 060614 visible desde Suzaku,EXACTO,FALLA,Oculto a -42.11 deg por la Tierra
+VIDA-Metaanalisis-blanco (v1),NIST primer clic / ajuste lejano (6 series),MEDIDO,INDETERMINADO,1031926374 ensayos; sin medida de supervivencia de emisor
+VIDA-Pathfinder-tercero,H1 Fermi->Konus >= 20 pp y p < 0.05,MEDIDO,FALLA,"+16.99 pp, p=0.007854 (7/28 vs 41/512)"
+VIDA-Pathfinder-tercero,H2 Forma vs duracion/brillo,MEDIDO,CUMPLE,"AUC 0.770, p=0.008700"
+VIDA-Pathfinder-tercero,H3 Fermi->Suzaku >= 15 pp,MEDIDO,CUMPLE,"+46.10 pp, p=1.07e-5 (11/19 vs 23/195)"
+VIDA-Pathfinder-tercero,H4 Konus->Suzaku >= 15 pp y p < 1/60,MEDIDO,FALLA,"+47.73 pp, p=0.017833 (4/6 vs 25/132)"
+VIDA-Pathfinder-tercero,Pronostico temprano 2.56 s (n=823),MEDIDO,FALLA,Brier peor que constante en ambas preguntas
+VIDA-Pathfinder-cruce,H1 Llegada K-F <= 384 ms,MEDIDO,CUMPLE,"53/62 (85.5%), mediana 51.6 ms"
+VIDA-Pathfinder-cruce,H2 Dos pulsos y orden en F y S,MEDIDO,CUMPLE,25/45 (55.6%) vs controles 9/45 y 11/45
+VIDA-Pathfinder-cruce,H3 Dureza F->S >= 75%,MEDIDO,CUMPLE,"34/44 (77.3%), aux 80% FALLA (const. 33/44)"
+VIDA-Pathfinder-cruce,H4 Coincidencia completa,MEDIDO,CUMPLE,"17/42 evaluables (17/64 total), 4 fuertes"
+VIDA-Pathfinder-emisor,G1 Astrometria XRT -> demora K-F,MEDIDO,CUMPLE,53/53 <= 10 ms (mediana 0.404 ms)
+VIDA-Pathfinder-emisor,G2 Persistencia y cierre XRT,MEDIDO,CUMPLE,49/51 > 1e4 s; 0/51 superempinados; 46/51 cierre
+VIDA-Pathfinder-emisor,G3 Absorcion intrinseca NH (PC),MEDIDO,CUMPLE,37/53 (69.8%); 4/4 fuertes con gas anfitrion
+VIDA-Pathfinder-emisor,G4a Transferencia dureza prompt->XRT,MEDIDO,FALLA,F->XRT 17/39 (const. 20/39); BAT->XRT 20/37
+VIDA-Pathfinder-emisor,G4b Cribado anomalia GRB 191031C (D02),MEDIDO,CORREGIDO_A_0,2 llamaradas omitidas (None->0) en entrada original
+VIDA-Pathfinder-JAXA-20261223,atFunctions GRB 060614 / 131229A / Wind-Swift,EXACTO,CUMPLE,"-42.1143 deg (flag 2), +60.5297 deg (flag 0), +4.2684 s"
+VIDA-Pathfinder-corte-triple-01,H1 Geometria atFunctions + negativas/limbo,EXACTO,CUMPLE,"<0.01 deg en 600 EHK; 12/12 neg, 6/6 limbo"
+VIDA-Pathfinder-corte-triple-01,H2 Corte abrupto sostenido A+B,MEDIDO,FALLA,0/64 nuevos y 0/63 historicos (0/127)
+VIDA-Pathfinder-corte-triple-01,H3 Prediccion sellada A+B -> C,EXACTO,INCONCLUSO_0_CANDIDATOS_AB_CON_COBERTURA_C,0 candidatos; control sincronia 70/70 tau_geom
+VIDA-Pathfinder-corte-triple-01,H4 Candidato no explicado (9999 nulos),MEDIDO,NO_APLICABLE_SIN_CANDIDATO_TRIPLE_H3,"[] (p_D2=0.3053, p_D4=0.4057)"
+VIDA-Pathfinder-corte-triple-01,Desafio 2 (I1..I3 -> I4),MEDIDO,CUMPLE,AUC 0.718 (H_impar) y 0.711 (N_nuevo); P5 nula falla
+VIDA-Pathfinder-nivel45-01,H_N4_1 Supervivencia XRT (N_nuevo_triple),MEDIDO,REVISAR_CORTES_O_COBERTURA,49/55 > 1e3 s; 1 OBSERVADO_NO_DETECTADO (GRB140521A)
+VIDA-Pathfinder-nivel45-01,H_N4_2 Cortos <=2s vs largos (49/51),MEDIDO,CUMPLE,"14/45 (31.1%) vs 49/51 (96.1%), Fisher p=3.76e-12"
+VIDA-Pathfinder-nivel45-01,H_N5_1 Ley del area Hawking GWTC,MEDIDO,CUMPLE,339/339 BBH rho<1; 0 viol >2 sigma (CP95 <0.880%)
+VIDA-Pathfinder-nivel45-01,H_N5_2 Orbital hang-up Kerr vs z,MEDIDO,FALLA,rho_s=+0.2246 < 0.25 (p_perm=9.999e-5)
+VIDA-Pathfinder-nivel45-01,H_Multi consenso 3 modelos,EXACTO,FALLA_PARCIAL,"3/3 veredictos, 352/352 N5, 116/131 N4 (etiquetas vacias)"
+VIDA-Pathfinder-asimetria-konus-01,H_AK_1 Binaria A->C en muestra triple,MEDIDO,FALLA_POTENCIA_BINARIA,"n_med=70, n1=2"
+VIDA-Pathfinder-asimetria-konus-01,H_AK_2 Banco 240 pulsos FRED ordinarios,MEDIDO,CUMPLE,"diff=75.56 pp, AUC_S=0.993"
+VIDA-Pathfinder-asimetria-konus-01,H_AK_3 Autopsia GRB140521A,MEDIDO,CUMPLE_EXPLICACION_ORDINARIA,No detectado XRT; prompt FRED ordinario 9.88s
+VIDA-Pathfinder-asimetria-konus-01,H_AK_4 Consenso K1==K2 (367) + Lean 6,EXACTO,FALLA,"354/367, Lean=6/6"
+VIDA-Pathfinder-ecos-gw-01,H_EGW_1 Piloto GW150914-v3 (blanqueo dual v2),MEDIDO,CUMPLE,"SNR=10.53, dt=-5.13 ms, GR (3.630), 2/2 cal."
+VIDA-Pathfinder-ecos-gw-01,H_EGW_2 Busqueda ciega 16 BBH (2.50 s),MEDIDO,CUMPLE_NULA_GR_0_DE_16,"0/16 cand. (8 GR, 8 baja SNR); max=3.998, p=0.282; CP95<=17.1%/31.2%"
+VIDA-Pathfinder-ecos-gw-01,H_EGW_3 Controles GR (16) + inyecciones (8),MEDIDO,CUMPLE,"0/16 FP; 8/8 inyecciones (med |err|=0.0, 5/8 exactas)"
+VIDA-Pathfinder-ecos-gw-01,H_EGW_4 Consenso 40/40 + Lean (EcosHorizonte),DEMOSTRADO,CUMPLE,"40/40 (diff=1.64e-7), 8 decl. Lean limpias (contraej. thm 3)"
+VIDA-Pathfinder-ecos-gw-02,H_5C_1 Piloto GW150914-v3 (2PN IMR 8.00 s),MEDIDO,CUMPLE,"SNR=19.83, dt=-6.59 ms, GR (3.644), Lam=180/1200 err=0"
+VIDA-Pathfinder-ecos-gw-02,H_5C_2 Rescate IMR >= 14/16 reales,MEDIDO,FALLA,8/16 (rescata GW170814 y GW191204; union 10/16); desfase 2PN en ligeras
+VIDA-Pathfinder-ecos-gw-02,H_5C_3 Busqueda 8.00 s + stacking real,MEDIDO,CUMPLE_NULA_GR,0/16 cand.; 1 alerta L1 GW190521 (Lam=1580); p_stack=0.015 (46.3% L1)
+VIDA-Pathfinder-ecos-gw-02,H_5C_4 Controles + largas + stack debil N=4,MEDIDO,FALLA,0/16 FP (p=0.178); 5/8 fuertes (6/6 med. err=0); debil Lam=580 p=0.0195
+VIDA-Pathfinder-ecos-gw-02,H_5C_5 Consenso 44/44 + Lean (StackingEcos),DEMOSTRADO,CUMPLE,"44/44 (diff=3.39e-5), 7/7 decl. Lean limpias (0 ax. thm 7)"
+Programa VIDA Pathfinder,Identificacion observacional de agujero blanco,DEMOSTRADO,INDETERMINADO,0 candidatos confirmados; falta observable directo de theta+>0 y theta->0

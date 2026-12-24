@@ -1,0 +1,10 @@
+'Frente.cancela_emision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.cota_demora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.orden_conservado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.banda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.disjuntas_excluyen_demora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.tres_bandas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.aumento_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.aumento_uniforme_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.ambiguedad_de_una_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Frente.limite_de_inferencia' does not depend on any axioms

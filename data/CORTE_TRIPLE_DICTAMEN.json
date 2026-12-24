@@ -1,0 +1,89 @@
+{
+  "utc_cierre": "2026-12-23T19:56:47.001200+00:00",
+  "autor": "Miguel Elías Flores (investigador aficionado independiente, México)",
+  "licencia": "LicenseRef-MITNC-1.0",
+  "nivel_maximo_evidencia": "NIVEL_1_A_2_SIN_CORTE_ABRUPTO_SOSTENIDO_TRIPLE",
+  "veredictos": {
+    "H1_geometria_atfunctions": "CUMPLE",
+    "H2_corte_abrupto_AB_nuevo": "FALLA",
+    "H2_corte_abrupto_AB_historico": "FALLA",
+    "H2_global": "FALLA",
+    "H3_prediccion_C_reservada": "INCONCLUSO_0_CANDIDATOS_AB_CON_COBERTURA_C",
+    "H4_no_explicado_fisicamente": "NO_APLICABLE_SIN_CANDIDATO_TRIPLE_H3",
+    "Desafio2_pronostico_I1_I3_a_I4": "CUMPLE",
+    "Identificacion_agujero_blanco": "INDETERMINADO_SIN_EVIDENCIA_DE_ANTIATRAPADA"
+  },
+  "conteos": {
+    "N_nuevo_triple": {
+      "en_catalogo": 92,
+      "elegibles_metadatos": 90,
+      "aptas_geometria_elv_gt_5": 64,
+      "h2_cortes_AB": 0,
+      "h2_sin_decision_AB": 0,
+      "h3_evaluables_en_C": 0,
+      "h3_aciertos_en_C": 0,
+      "h3_sin_decision_en_C": 0,
+      "wilson_95_h2": [
+        0.0,
+        0.05662405979280534
+      ]
+    },
+    "H_retrospectivo_64": {
+      "en_catalogo": 64,
+      "aptas_geometria_elv_gt_5": 63,
+      "h2_cortes_AB": 0,
+      "h2_sin_decision_AB": 0,
+      "h3_evaluables_en_C": 0,
+      "h3_aciertos_en_C": 0,
+      "h3_sin_decision_en_C": 0,
+      "wilson_95_h2": [
+        0.0,
+        0.057471199588851725
+      ]
+    },
+    "control_sincronia_no_candidato": {
+      "evaluables_con_C": 69,
+      "dentro_pm_0512s": 38
+    },
+    "candidatos_triples_H3": 0
+  },
+  "sellos_verificados": {
+    "sellos_previos_json": "1885ad0635e6f1b39c8e8a55b40a01e039bde47da8364a1c53ea07cf27a94e85",
+    "orbitas_selladas": "1657d29c43b4d2e5525060e58823d68570a83587a4c05f3c78bdd7ef727065f8",
+    "prediccion_ab_sellada": "c91abc3e69bfcf8591dbb365bd4ec6e5ec81f07ebd8c38f73df86e6fca125622",
+    "desafio2_sellado": "c151c3f4303345d0392212fe9f99621172e14eb6e3afd1f5a8326b7d8bb9e943",
+    "llave_c": "6ac130ef9e876240cc5ecda72b4a456eaf4dcf1d904343f8dafd0eb5cdd72e74",
+    "sobres_zip": [
+      "sobre-lean-corte-20261223-1331.zip",
+      "sobre-refutacion-20261223-1356.zip",
+      "sobre-sensor-c-1-20261223-1331.zip",
+      "sobre-sensor-c-2-20261223-1331.zip"
+    ],
+    "tabla_resultados_csv": "4c8b8f4fddda8dd8fefb0899ae71ae824ecc832a27bfd8c9d921cb325898ef48"
+  },
+  "desafio2_resumen": {
+    "H_impar": {
+      "n_ventanas": 338,
+      "n_caidas_I4": 23,
+      "auc_causal": 0.7181504485852312,
+      "auc_solo_snr": 0.5861973775017253,
+      "brier_causal": 0.06071545214616993,
+      "brier_solo_snr": 0.06312568725660553,
+      "brier_constante": 0.06341913825799433,
+      "mejora_brier_vs_constante": 0.0027036861118244007
+    },
+    "N_nuevo": {
+      "n_ventanas": 278,
+      "n_caidas_I4": 45,
+      "auc_causal": 0.7107296137339055,
+      "auc_solo_snr": 0.47172150691464,
+      "brier_causal": 0.12703031893372574,
+      "brier_solo_snr": 0.14517511355604729,
+      "brier_constante": 0.14419255962136765,
+      "mejora_brier_vs_constante": 0.01716224068764191
+    }
+  },
+  "refutacion_p_global_9999": 0.0143,
+  "candidatos_triples": [],
+  "requiere_nota_tecnica_ingles": false
+}

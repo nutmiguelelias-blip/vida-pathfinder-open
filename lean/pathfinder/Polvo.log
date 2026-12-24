@@ -1,0 +1,7 @@
+'Vida.Meta.Polvo.radio_y_velocidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.energia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.datos_de_frontera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.no_exige_colapso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.criterio_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.signos_radiales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Meta.Polvo.contraste_dos_bandas' depends on axioms: [propext, Classical.choice, Quot.sound]

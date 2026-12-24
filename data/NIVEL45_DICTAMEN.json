@@ -1,0 +1,235 @@
+{
+  "utc_cierre": "2026-12-23T21:53:54.479692+00:00",
+  "autor": "Miguel Elías Flores (investigador aficionado independiente, México)",
+  "licencia": "LicenseRef-MITNC-1.0",
+  "modelos": [
+    "claude-opus-5-5-high",
+    "gemini-4-neon-xhigh",
+    "openai-codex-cli (gpt-6.3-astra)"
+  ],
+  "veredictos": {
+    "H_N4_1_supervivencia_xrt_N_nuevo_triple": "REVISAR_CORTES_O_COBERTURA",
+    "H_N4_2_cortos_vs_largos_pers_1e4": "CUMPLE",
+    "H_N5_1_ley_area_hawking_gwtc": "CUMPLE",
+    "H_N5_2_kerr_hangup_vs_propagacion": "FALLA",
+    "H_Multi_consenso_3_de_3_modo_opaco": "FALLA_PARCIAL",
+    "Identificacion_agujero_blanco": "INDETERMINADO_SIN_EVIDENCIA_DE_ANTIATRAPADA"
+  },
+  "nivel4_por_modelo": {
+    "opus": {
+      "N_nuevo_triple_con_flujo": 55,
+      "N_nuevo_triple_pers_1e3": 49,
+      "N_nuevo_triple_supervivencia_std_o_hle": 53,
+      "frac_supervivencia_nuevo": 0.9636363636363636,
+      "N_nuevo_triple_corte_bolometrico": 1,
+      "N_nuevo_triple_obs_no_det": 1,
+      "cortos_total": 59,
+      "cortos_con_flujo": 45,
+      "cortos_pers_1e4": 14,
+      "cortos_corte_bolometrico": 0,
+      "wilson95_cortos_p1e4_sobre_xrt": [
+        0.1952869926365341,
+        0.45664805577366824
+      ],
+      "fisher_less_p_sobre_xrt": 3.758685559718557e-12,
+      "fisher_less_p_sobre_total": 3.1656277096880275e-09,
+      "veredicto_H_N4_1": "REVISAR_CORTES_O_COBERTURA",
+      "veredicto_H_N4_2": "CUMPLE"
+    },
+    "neon": {
+      "N_nuevo_triple_con_flujo": 55,
+      "N_nuevo_triple_pers_1e3": 49,
+      "N_nuevo_triple_supervivencia_std_o_hle": 55,
+      "frac_supervivencia_nuevo": 1.0,
+      "N_nuevo_triple_corte_bolometrico": 1,
+      "N_nuevo_triple_obs_no_det": 1,
+      "cortos_total": 59,
+      "cortos_con_flujo": 45,
+      "cortos_pers_1e4": 14,
+      "cortos_corte_bolometrico": 0,
+      "wilson95_cortos_p1e4_sobre_xrt": [
+        0.1952869926365341,
+        0.45664805577366824
+      ],
+      "fisher_less_p_sobre_xrt": 3.758685559718557e-12,
+      "fisher_less_p_sobre_total": 3.1656277096880275e-09,
+      "veredicto_H_N4_1": "REVISAR_CORTES_O_COBERTURA",
+      "veredicto_H_N4_2": "CUMPLE"
+    },
+    "codex": {
+      "N_nuevo_triple_con_flujo": 55,
+      "N_nuevo_triple_pers_1e3": 49,
+      "N_nuevo_triple_supervivencia_std_o_hle": 53,
+      "frac_supervivencia_nuevo": 0.9636363636363636,
+      "N_nuevo_triple_corte_bolometrico": 1,
+      "N_nuevo_triple_obs_no_det": 1,
+      "cortos_total": 59,
+      "cortos_con_flujo": 45,
+      "cortos_pers_1e4": 14,
+      "cortos_corte_bolometrico": 0,
+      "wilson95_cortos_p1e4_sobre_xrt": [
+        0.1952869926365341,
+        0.45664805577366824
+      ],
+      "fisher_less_p_sobre_xrt": 3.758685559718557e-12,
+      "fisher_less_p_sobre_total": 3.1656277096880275e-09,
+      "veredicto_H_N4_1": "REVISAR_CORTES_O_COBERTURA",
+      "veredicto_H_N4_2": "CUMPLE"
+    }
+  },
+  "nivel5_por_modelo": {
+    "opus": {
+      "n_bbh_reales": 339,
+      "frac_rho_lt_1": 1.0,
+      "frac_chi_crit_ge_085": 1.0,
+      "n_violaciones_gt_2sigma_reales": 0,
+      "n_anomalia_revision_reales_bbh": 3,
+      "estadistica_robusta_rho_lt_1": {
+        "n_bbh": 330,
+        "frac_rho_lt_1": 1.0,
+        "frac_chi_crit_ge_085": 0.9939393939393939,
+        "n_violaciones_gt_2sigma": 0,
+        "spearman_chi_eta": 0.2245687651541026,
+        "p_perm_10000": 9.999000099990002e-05,
+        "delta_mediana_terciles": 0.0033716598477907256,
+        "spearman_z_eta": 0.21755627339564887
+      },
+      "veredicto_H_N5_1": "CUMPLE",
+      "veredicto_H_N5_2": "FALLA"
+    },
+    "neon": {
+      "n_bbh_reales": 339,
+      "frac_rho_lt_1": 1.0,
+      "frac_chi_crit_ge_085": 1.0,
+      "n_violaciones_gt_2sigma_reales": 0,
+      "n_anomalia_revision_reales_bbh": 3,
+      "estadistica_robusta_rho_lt_1": {
+        "n_bbh": 343,
+        "n_bbh_correlacion": 330,
+        "frac_rho_lt_1": 1.0,
+        "frac_chi_crit_ge_085": 0.9941690962099126,
+        "n_violaciones_gt_2sigma": 0,
+        "spearman_chi_eta": 0.22456876515410262,
+        "p_perm_10000": 9.999000099990002e-05,
+        "delta_mediana_terciles": 0.0033716598477907256,
+        "spearman_z_eta": 0.2175562733956489
+      },
+      "veredicto_H_N5_1": "CUMPLE",
+      "veredicto_H_N5_2": "FALLA"
+    },
+    "codex": {
+      "n_bbh_reales": 339,
+      "frac_rho_lt_1": 1.0,
+      "frac_chi_crit_ge_085": 1.0,
+      "n_violaciones_gt_2sigma_reales": 0,
+      "n_anomalia_revision_reales_bbh": 3,
+      "estadistica_robusta_rho_lt_1": {
+        "n_bbh": 330,
+        "frac_rho_lt_1": 1.0,
+        "frac_chi_crit_ge_085": 0.9939393939393939,
+        "n_violaciones_gt_2sigma": 0,
+        "spearman_chi_eta": 0.2245687651541026,
+        "p_perm_10000": 9.999000099990002e-05,
+        "delta_mediana_terciles": 0.0033716598477907256,
+        "spearman_z_eta": 0.21755627339564887
+      },
+      "veredicto_H_N5_1": "CUMPLE",
+      "veredicto_H_N5_2": "FALLA"
+    }
+  },
+  "casos_reales_corte_bolometrico_n4": [
+    {
+      "token": "xrt_bff9da5469d76caa",
+      "origen": "REAL",
+      "cohorte": "N_nuevo_triple",
+      "evento_id": "GRB140521A",
+      "obs8": "00599546",
+      "estado_AB_corte_triple": "SIN_CORTE_ESTRICTO_EN_AB",
+      "control_sincronia_AB": false,
+      "n_pts_raw": 0,
+      "estado_visibilidad_raw": "OBSERVADO_NO_DETECTADO",
+      "clasif_opus": "CORTE_BOLOMETRICO_XRT",
+      "n_pts": 0,
+      "n_ul": 0,
+      "alpha": null
+    }
+  ],
+  "anomalias_reales_n5": [
+    {
+      "token": "gw_470ec20de5acf20a",
+      "origen": "REAL",
+      "commonName": "GW170817",
+      "catalog": "GWTC-1-confident",
+      "codigo_frontera": "503d803bba5b39d720",
+      "cls": "BNS_o_NSBH",
+      "rho": -0.044770408163265274,
+      "z_violacion": null,
+      "eta_rad": -0.02564102564102558,
+      "chi_crit": 1.0,
+      "clasif_opus": "ANOMALIA_REVISION"
+    },
+    {
+      "token": "gw_7203b0a6beb670a3",
+      "origen": "REAL",
+      "commonName": "GW200308_173609",
+      "catalog": "GWTC-3-confident",
+      "codigo_frontera": "cd53bc3c85047a172d",
+      "cls": "BBH",
+      "rho": 0.07851239669421495,
+      "z_violacion": -0.22895430901463146,
+      "eta_rad": -0.047619047619047616,
+      "chi_crit": 0.9969131374223785,
+      "clasif_opus": "ANOMALIA_REVISION"
+    },
+    {
+      "token": "gw_88f880eda338e9a2",
+      "origen": "REAL",
+      "commonName": "GW250211_043543",
+      "catalog": "GWTC-6.0",
+      "codigo_frontera": "35c94321cbd9013279",
+      "cls": "BBH",
+      "rho": 0.06612244897959174,
+      "z_violacion": -0.8293650427112049,
+      "eta_rad": 0.0,
+      "chi_crit": 0.9978115161396672,
+      "clasif_opus": "ANOMALIA_REVISION"
+    },
+    {
+      "token": "gw_f25667c0742602a4",
+      "origen": "REAL",
+      "commonName": "GW241116_151753",
+      "catalog": "GWTC-5.0",
+      "codigo_frontera": "dbe89edbb01131027e",
+      "cls": "BBH",
+      "rho": 0.2135180055401662,
+      "z_violacion": -0.5962337900366778,
+      "eta_rad": -0.010638297872340425,
+      "chi_crit": 0.9769391287639929,
+      "clasif_opus": "ANOMALIA_REVISION"
+    }
+  ],
+  "consenso_resumen": {
+    "n4_acuerdo": "116/131",
+    "n5_acuerdo": "352/352",
+    "sinteticos_100pct": true,
+    "lean_ok": true
+  },
+  "sobres_zip": [
+    "sobre-L45-neon-20261223-1540.zip",
+    "sobre-N4-codex-20261223-1412.zip",
+    "sobre-N4-neon-20261223-1412.zip",
+    "sobre-N4-opus-v2-20261223-1540.zip",
+    "sobre-N5-codex-20261223-1422.zip",
+    "sobre-N5-neon-20261223-1422.zip",
+    "sobre-N5-opus-v2-20261223-1540.zip",
+    "sobre-R45-codex-20261223-1553.zip",
+    "sobre-R45-opus-v2-20261223-1553.zip"
+  ],
+  "sellos": {
+    "sellos_previos_json": "4cbf69bb9c1db72e0cf668df34ba1c39d516c5047722102610b263ab48dbd98d",
+    "llave_n4": "c5b21d21af9796a8c98e76d291db492462bf8b55623fe0654083b129f7e75fd0",
+    "llave_n5": "bc493277286ebfd2bf774550c7fd20670689e13eb77514fcba3603c523335316",
+    "tabla_nivel4_csv": "e279add41e500f4e3c05b654d7ff78d26890b87f4800ee710ad0f9ed57acd528",
+    "tabla_nivel5_csv": "1e19f95acda5e8818bb071291065b7139212ba79f00e523367d0287d2541b6d0"
+  }
+}

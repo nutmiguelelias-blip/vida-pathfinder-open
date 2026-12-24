@@ -1,0 +1,13 @@
+'area_kerr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'area_kerr_le_schwarzschild' depends on axioms: [propext, Classical.choice, Quot.sound]
+'criterio_area_suficiente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'criterio_spin_critico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'techo_eficiencia_hawking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'asimetria_temporal_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'razon_masa_simetrica_acotada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'compacidad_orbital_kepler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cota_compacidad_contacto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'chirp_vs_antichirp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'degeneracion_duracion_compacidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'visibilidad_no_deteccion' does not depend on any axioms
+'ventana_corta_indistinguible' depends on axioms: [propext, Classical.choice, Quot.sound]

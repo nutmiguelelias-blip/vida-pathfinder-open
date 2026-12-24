@@ -1,0 +1,150 @@
+{
+  "schema": "hzv_reel_master_audit_v1",
+  "hzv_version": "2.0.0",
+  "hzv_license": "Apache-2.0",
+  "compresion_con_perdida": true,
+  "nota_honestidad": "Tanto H.264 (libx264) como HZV v2.0.0 Modo V (--mode vida) y FiberReconstructor (--preset instagram) son procesos con pérdida controlada; no se afirma MSE=0 ni compresión sin pérdida. El CRC-32 verifica integridad del flujo binario .hzv.",
+  "gpu_guard": {
+    "gpu_name": "NVIDIA GeForce GTX 1650",
+    "memory_free_mib": 3935,
+    "memory_used_mib": 0,
+    "power_draw_w": 6.59,
+    "hzv_device_selected": "auto"
+  },
+  "mezzanine": {
+    "path_local_backup": "<BACKUP_DIR>",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "nb_frames": 720,
+    "duration_s": 30.0,
+    "bit_rate_bps": 5870690,
+    "color_space": "bt709",
+    "color_primaries": "",
+    "color_transfer": "",
+    "chapters_count": 5,
+    "bytes": 22015088,
+    "sha256": "1444fa6ed475bd4970068127e5a137ff90d7b77e3c441a316f4540d5c8aaff3c"
+  },
+  "master_hzv_mp4": {
+    "path": "outputs/VIDA-Pathfinder-publicacion-abierta-v1/video/VIDA-Pathfinder-Quantum-30s-Reel-9x16-HZV-Master.mp4",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "nb_frames": 720,
+    "duration_s": 30.0,
+    "bit_rate_bps": 5358546,
+    "color_space": "bt709",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "chapters_count": 5,
+    "bytes": 20094548,
+    "sha256": "d9b67d57c9541f02e521d9387d3a3ab3142762c2ea2158d157a7a7aebb8e1cbc",
+    "ffmpeg_xerror_check": {
+      "rc": 0,
+      "stderr": "",
+      "ok": true
+    },
+    "hzv_reconstruct": {
+      "preset": "instagram",
+      "profile": "master",
+      "qp": 10,
+      "encoder": "libx264",
+      "device_used": "cuda",
+      "total_wall_ms": 22442.989300005138,
+      "end_to_end_fps": 32.08128785231988,
+      "gpu_kernel_ms": 1514.4477138519287,
+      "gpu_kernel_fps": 475.4208371900228
+    },
+    "quality_vs_mezzanine_lossy": {
+      "psnr_y_db": 43.823763,
+      "psnr_u_db": 47.934838,
+      "psnr_v_db": 53.31879,
+      "psnr_avg_db": 45.072779,
+      "psnr_min_db": 44.708227,
+      "psnr_max_db": 45.495549,
+      "ssim_y": 0.996166,
+      "ssim_u": 0.995927,
+      "ssim_v": 0.997047,
+      "ssim_all": 0.996273,
+      "ssim_all_db": 24.28602
+    }
+  },
+  "social_stress_test_1p8mbps": {
+    "descripcion": "Recompresión extrema simulada estilo Instagram a 1.8 Mbps (VBR max 2.2 Mbps) y posterior restauración con HZV v2.0.0 (--preset instagram --profile master).",
+    "compressed_1p8mbps": {
+      "bytes": 6661896,
+      "bit_rate_bps": 1776505,
+      "quality_vs_mezzanine": {
+        "psnr_y_db": 45.733195,
+        "psnr_u_db": 50.587189,
+        "psnr_v_db": 49.675262,
+        "psnr_avg_db": 46.765643,
+        "psnr_min_db": 42.112935,
+        "psnr_max_db": 50.499943,
+        "ssim_y": 0.993759,
+        "ssim_u": 0.994122,
+        "ssim_v": 0.992902,
+        "ssim_all": 0.993677,
+        "ssim_all_db": 21.990538
+      }
+    },
+    "hzv_restored_from_1p8mbps": {
+      "bytes": 19133461,
+      "bit_rate_bps": 5102256,
+      "device_used": "cuda",
+      "total_wall_ms": 23752.574700047262,
+      "end_to_end_fps": 30.312503342998323,
+      "quality_vs_mezzanine": {
+        "psnr_y_db": 41.81508,
+        "psnr_u_db": 46.896441,
+        "psnr_v_db": 49.346858,
+        "psnr_avg_db": 43.077138,
+        "psnr_min_db": 40.532437,
+        "psnr_max_db": 44.454892,
+        "ssim_y": 0.990776,
+        "ssim_u": 0.993073,
+        "ssim_v": 0.992421,
+        "ssim_all": 0.991433,
+        "ssim_all_db": 20.671794
+      }
+    },
+    "delta_restored_minus_compressed": {
+      "psnr_avg_db": -3.6885,
+      "psnr_y_db": -3.9181,
+      "ssim_all": -0.002244,
+      "ssim_y": -0.002983
+    }
+  },
+  "hzv_native_archive": {
+    "path_local_backup": "<BACKUP_DIR>",
+    "mode": "vida",
+    "vida_q": 80,
+    "bytes": 3895855,
+    "sha256": "601dd518ede8356c80754121a7416a8182f1df7d248aac3d74690616eec56e6d",
+    "raw_yuv420p_bytes": 2239488000,
+    "ratio_vs_raw_yuv": 574.84,
+    "ratio_vs_mezzanine_bytes": 5.651,
+    "encode_device": "cuda",
+    "encode_wall_ms": 16976.888899924234,
+    "encode_fps": 42.41059738590934,
+    "decode_verify": {
+      "device": "cuda",
+      "frames": 720,
+      "crc_all_passed": true,
+      "yuv_sha256": "01d66aa2d837ee61f7bd6a2484cbe8b67bfdd1fc74487281a559bfdecd4bfe90",
+      "decode_wall_ms": 11310.28720003087,
+      "decode_fps": 63.65886093485184,
+      "realtime_x": 2.65245253895216
+    }
+  },
+  "pipeline_total_wall_s": 102.94
+}

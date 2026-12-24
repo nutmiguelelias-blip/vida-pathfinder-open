@@ -1,0 +1,227 @@
+{
+  "utc": "2026-12-23T23:18:56.639556+00:00",
+  "version_compilador": "Lean 4.37.0-rc1",
+  "axiomas_permitidos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "total_teoremas_serie_437": 168,
+  "total_ejemplos_serie_437": 3,
+  "todos_limpios": true,
+  "modulos_serie_437": [
+    {
+      "id": "Q0",
+      "campana": "VIDA-Quantum v0.1.0",
+      "modulos": [
+        "PrimerFoton.lean",
+        "LimiteClic.lean",
+        "RegionBlanca.lean",
+        "VidaQuantum.lean",
+        "ParesCausales.lean",
+        "Retorno.lean",
+        "VidaQuantumCompleta.lean",
+        "Ejemplo.lean"
+      ],
+      "teoremas": 57,
+      "ejemplos": 3,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/vida_quantum/",
+      "evidencia_paquete": "lean/vida_quantum/"
+    },
+    {
+      "id": "M1",
+      "campana": "VIDA-Metaanalisis-blanco",
+      "modulos": [
+        "Polvo.lean"
+      ],
+      "teoremas": 7,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/Polvo.log",
+      "evidencia_paquete": "lean/pathfinder/Polvo.log"
+    },
+    {
+      "id": "T1",
+      "campana": "VIDA-Pathfinder-tercero",
+      "modulos": [
+        "Picos.lean"
+      ],
+      "teoremas": 13,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/Picos-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/Picos-auditoria.log"
+    },
+    {
+      "id": "T1",
+      "campana": "VIDA-Pathfinder-tercero",
+      "modulos": [
+        "Interpolado.lean"
+      ],
+      "teoremas": 11,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/Interpolado-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/Interpolado-auditoria.log"
+    },
+    {
+      "id": "CR",
+      "campana": "VIDA-Pathfinder-cruce",
+      "modulos": [
+        "Frente.lean"
+      ],
+      "teoremas": 10,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/Frente.log",
+      "evidencia_paquete": "lean/pathfinder/Frente.log"
+    },
+    {
+      "id": "EM",
+      "campana": "VIDA-Pathfinder-emisor",
+      "modulos": [
+        "EmisorPropagacion.lean"
+      ],
+      "teoremas": 17,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/EmisorPropagacion.log",
+      "evidencia_paquete": "lean/pathfinder/EmisorPropagacion.log"
+    },
+    {
+      "id": "FR",
+      "campana": "VIDA-Pathfinder-frontera",
+      "modulos": [
+        "FronteraCausal.lean"
+      ],
+      "teoremas": 13,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/FronteraCausal.log",
+      "evidencia_paquete": "lean/pathfinder/FronteraCausal.log"
+    },
+    {
+      "id": "CT",
+      "campana": "VIDA-Pathfinder-corte-triple-01",
+      "modulos": [
+        "CorteTriple.lean"
+      ],
+      "teoremas": 11,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/CorteTriple-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/CorteTriple-auditoria.log"
+    },
+    {
+      "id": "N45",
+      "campana": "VIDA-Pathfinder-nivel45-01",
+      "modulos": [
+        "Nivel45Blanco.lean"
+      ],
+      "teoremas": 8,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/Nivel45Blanco-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/Nivel45Blanco-auditoria.log"
+    },
+    {
+      "id": "AK",
+      "campana": "VIDA-Pathfinder-asimetria-konus-01",
+      "modulos": [
+        "AsimetriaFred.lean"
+      ],
+      "teoremas": 6,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/AsimetriaFred-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/AsimetriaFred-auditoria.log"
+    },
+    {
+      "id": "EGW1",
+      "campana": "VIDA-Pathfinder-ecos-gw-01",
+      "modulos": [
+        "EcosHorizonte.lean"
+      ],
+      "teoremas": 8,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/EcosHorizonte-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/EcosHorizonte-auditoria.log"
+    },
+    {
+      "id": "EGW2",
+      "campana": "VIDA-Pathfinder-ecos-gw-02",
+      "modulos": [
+        "StackingEcos.lean"
+      ],
+      "teoremas": 7,
+      "ejemplos": 0,
+      "limpio": true,
+      "sorryAx": false,
+      "evidencia": "lean/pathfinder/StackingEcos-auditoria.log",
+      "evidencia_paquete": "lean/pathfinder/StackingEcos-auditoria.log"
+    }
+  ],
+  "rama_historica_separada_sin_sumar": [
+    {
+      "campana": "Pathfinder-IV",
+      "archivos_lean": 7
+    },
+    {
+      "campana": "Pathfinder-VII",
+      "archivos_lean": 12
+    },
+    {
+      "campana": "Pathfinder-VIII",
+      "archivos_lean": 14
+    },
+    {
+      "campana": "Pathfinder-IX",
+      "archivos_lean": 16
+    },
+    {
+      "campana": "Pathfinder-X",
+      "archivos_lean": 16
+    },
+    {
+      "campana": "Pathfinder-XI",
+      "archivos_lean": 17
+    },
+    {
+      "campana": "VIDA-Pathfinder-T052",
+      "archivos_lean": 2
+    },
+    {
+      "campana": "VIDA-Pathfinder-T052-espectro",
+      "archivos_lean": 4
+    },
+    {
+      "campana": "VIDA-Pathfinder-trapecio-cuatro",
+      "archivos_lean": 3
+    },
+    {
+      "campana": "VIDA-Pathfinder-materia-luz",
+      "archivos_lean": 2
+    },
+    {
+      "campana": "VIDA-Pathfinder-reloj",
+      "archivos_lean": 5
+    },
+    {
+      "campana": "VIDA-Pathfinder-area",
+      "archivos_lean": 4
+    }
+  ]
+}

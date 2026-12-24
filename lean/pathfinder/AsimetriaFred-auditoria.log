@@ -1,0 +1,4 @@
+﻿OK 1/3: 0 palabras prohibidas fuera de comentarios.
+Compilando <PROJECT_ROOT> con <LEAN_TOOLCHAIN> ...
+OK 2/3: compilación limpia (código 0).
+OK 3/3: 6 declaraciones `#print axioms` verificadas; todas dentro de ['Classical.choice', 'Quot.sound', 'propext'].

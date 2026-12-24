@@ -1,0 +1,7 @@
+Fuente PrimerFoton.lean sha256 e14657b7ca22593b7d81dd425ad633bfd6587750f51de8a7cfc4eaaffac904ef
+python -I -B -X utf8 auditar_lean.py PrimerFoton.lean --lean lean.exe
+Código de salida 0
+OK 1/3: 0 palabras prohibidas fuera de comentarios.
+Compilando PrimerFoton.lean con <LEAN_TOOLCHAIN> ...
+OK 2/3: compilación limpia (código 0).
+OK 3/3: 15 declaraciones `#print axioms` verificadas; todas dentro de ['Classical.choice', 'Quot.sound', 'propext'].

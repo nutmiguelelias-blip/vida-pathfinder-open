@@ -1,0 +1,13 @@
+Archivo outputs\VIDA-Pathfinder-tercero\lean\Picos.lean
+SHA-256 ca33d180a76818c2fbb0f5677658e64e1f8ad1a455e565f1a9c72c19b1357a33
+Auditor <PROJECT_ROOT>
+SHA-256 auditor 5c00f20c13d350fe77896a01509f01faffae75e0703355fc1ad664a0d1e5785a
+LEAN_NUM_THREADS=1
+LEAN_PATH=<LEAN_MATHLIB_DIR>
+Comando python -I -B -X utf8 <PROJECT_ROOT> outputs\VIDA-Pathfinder-tercero\lean\Picos.lean --lean <LEAN_TOOLCHAIN>
+Salida 0
+
+OK 1/3: 0 palabras prohibidas fuera de comentarios.
+Compilando outputs\VIDA-Pathfinder-tercero\lean\Picos.lean con <LEAN_TOOLCHAIN> ...
+OK 2/3: compilación limpia (código 0).
+OK 3/3: 13 declaraciones `#print axioms` verificadas; todas dentro de ['Classical.choice', 'Quot.sound', 'propext'].

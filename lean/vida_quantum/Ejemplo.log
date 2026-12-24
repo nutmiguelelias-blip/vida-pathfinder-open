@@ -1,0 +1,6 @@
+Vida.Quantum.parada_finita {A B : Type} [Fintype B] [DecidableEq B] (ks : List (Bool → B → B → ℂ))
+  (h : ∀ K ∈ ks, completa K) (ρ : A → B → A → B → ℂ) : hastaPrimerClic ks ρ = reducida ρ
+Vida.Quantum.limite_primer_foton {A B : Type} [Fintype A] [Fintype B] [DecidableEq B] (E : A → A → ℂ)
+  (ρ : A → B → A → B → ℂ) (ks : List (Bool → B → B → ℂ)) (hc : ∀ K ∈ ks, completa K) (p s1 s0 : ℝ) (hp : p ≤ 1)
+  (hs : s0 ≤ 1) (hdatos : lectura E (hastaPrimerClic ks ρ) = Clic.total p s1 s0) : p * (1 - s1) ≤ 1 - sobrevive E ρ
+Vida.Quantum.Blanca.no_entra {r M : ℝ → ℝ} {a b : ℝ} (hc : Blanca.tramo r M a b) (ha : 2 * M a ≤ r a) : 2 * M b ≤ r b

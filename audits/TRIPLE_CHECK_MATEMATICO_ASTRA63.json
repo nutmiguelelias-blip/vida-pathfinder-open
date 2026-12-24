@@ -1,0 +1,236 @@
+{
+  "schema": "triple_check_matematico_astra63_v1",
+  "utc": "2026-12-24T13:26:00+00:00",
+  "veredicto_global": "TRIPLE_CHECK_PASS",
+  "defectos_bloqueantes_abiertos": 0,
+  "verificador_independiente": {
+    "modelo": "gpt-6.3-astra",
+    "cli": "openai-codex-cli v0.166.0",
+    "reasoning_effort": "max",
+    "sandbox": "read-only",
+    "fases_ejecutadas": [
+      "Fase A: correlacion matematica, estadistica, Lean 4, Physika y metadatos",
+      "Fase B (ronda 1): inspeccion visual + matematica de ambas hojas de contacto y HZV (6 hallazgos B-01..B-06)",
+      "Fase B (cierre): re-verificacion visual de 8/8 puntos tras correcciones -> TRIPLE_CHECK_PASS"
+    ]
+  },
+  "puertas": {
+    "gate_1_lean4_unicode": {
+      "estado": "PASS",
+      "archivos_lean": 19,
+      "registros_axiomas_verificados": 19,
+      "declaraciones_auditadas": 168,
+      "ejemplos": 3,
+      "sorryAx": 0,
+      "recompilados_en_vivo": 13,
+      "declaraciones_recompiladas_en_vivo": 97,
+      "axiomas_permitidos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "tarjetas_video_verificadas": 10,
+      "tofu_detectado": 0,
+      "corte_triple_marcado_extracto": true
+    },
+    "gate_2_exactitud_matematica_y_encuadre": {
+      "estado": "PASS",
+      "matriz_filas": 42,
+      "desglose_veredictos": {
+        "CUMPLE_familia": 24,
+        "FALLA_familia": 12,
+        "INDET_INCONC_NA": 4,
+        "REVISAR_CORTES_O_COBERTURA": 1,
+        "CORREGIDO_A_0": 1
+      },
+      "etiquetas_epistemicas": {
+        "MEDIDO": 33,
+        "EXACTO": 6,
+        "DEMOSTRADO": 3
+      },
+      "suites_verificadas": "21/21",
+      "entradas_abiertas": 202,
+      "rutas_excluidas_limites": 528,
+      "nivel_1_3_corte_triple": {
+        "rafagas_elv_gt_5": 127,
+        "cortes_abruptos_sostenidos": 0,
+        "wilson95_0_de_64": [0.0, 0.05662406],
+        "wilson95_0_de_63": [0.0, 0.0574712],
+        "cp95_unilateral_0_de_127": 0.02331241,
+        "controles_sincronia_tau_geom": "70/70",
+        "p_signos_unilateral_70": 8.47032947e-22,
+        "bordes_ciegos_0512s": "38/69",
+        "grb060614_suzaku_deg": -42.1143,
+        "grb060614_flag": 2
+      },
+      "nivel_4_swift_xrt": {
+        "supervivencia_gt_1e3_s": "49/55",
+        "cortos_gt_1e4_s": "14/45",
+        "largos_gt_1e4_s": "49/51",
+        "fisher_unilateral_p": 3.75868556e-12,
+        "fisher_bilateral_p": 4.24304782e-12,
+        "grb140521a_xrt": "OBSERVADO_NO_DETECTADO (prompt FRED ordinario BAT T90=9.88 s)"
+      },
+      "nivel_5a_gwtc": {
+        "bbh_rho_lt_1": "339/339",
+        "bbh_chi_crit_ge_085": "339/339",
+        "violaciones_gt_2sigma": 0,
+        "cp95_unilateral_0_de_339": 0.00879804,
+        "correlacion_chi_eff_eta_tilde_n": 330,
+        "spearman_rho_s": 0.2246,
+        "umbral_preregistrado": 0.25,
+        "veredicto_hangup": "FALLA",
+        "nota_area_kerr": "rho < 1 equivale a M_f^2 > m_1^2 + m_2^2; el crecimiento estricto del area de Kerr requiere ademas |chi_f| < chi_crit (valido para cualesquiera |chi_1|,|chi_2| <= 1 segun Teorema 4 en Nivel45Blanco.lean)."
+      },
+      "nivel_5b_ecos_gw_01": {
+        "piloto_gw150914_real_rho_max": 3.630461,
+        "piloto_gw150914_real_lambda": 164,
+        "piloto_cal_160_best_rho": [148, 7.366958],
+        "piloto_cal_240_best_rho": [240, 9.382599],
+        "candidatos_reales": "0/16",
+        "medibles_reales": 8,
+        "cp95_unilateral_0_de_16_conservador": "<= 17.08%",
+        "cp95_unilateral_0_de_8_conservador": "<= 31.24%",
+        "p_global_offsource": 0.282,
+        "fp_controles_gr": "0/16",
+        "inyecciones_recuperadas": "8/8",
+        "consenso_ciego": "40/40"
+      },
+      "nivel_5c_ecos_gw_02": {
+        "candidatos_bilaterales_reales": "0/16",
+        "medibles_reales_5c": 8,
+        "union_medibles_5b_5c": "10/16",
+        "alerta_monodetector_evento": "GW190521_074359-v2",
+        "alerta_lambda": 1580,
+        "alerta_h1": 0.3562,
+        "alerta_l1": 6.3781,
+        "pico_bruto_1580": 88.1187,
+        "participacion_pico_bruto_pct": 46.31,
+        "pico_suavizado_1580": 70.9335,
+        "p_stack_global_suavizado": 0.015,
+        "fp_bilaterales_controles": "0/16",
+        "alertas_monodetector_controles": "2/16",
+        "p_stack_ctrl": 0.1782,
+        "inyecciones_fuertes_recuperadas": "5/8",
+        "inyecciones_fuertes_medibles_err_0": "6/6",
+        "pila_debil_n4_lambda_peak": 580,
+        "p_stack_weak": 0.0195,
+        "consenso_ciego": "44/44"
+      },
+      "vida_quantum": {
+        "teoremas": 57,
+        "ejemplos": 3,
+        "ensayos_nist": 1031926374,
+        "heraldos_sekatski": 3825860,
+        "coincidencias_dobles_300ps_500ps": 1146
+      },
+      "physika_npz": {
+        "bytes": 158323,
+        "sha256": "6edfd786bef7c8d798ee1cd7a717c009d083a0182aea1b95b85d09b395e17ba8",
+        "a1_in_rebotes": "18/18",
+        "a1_in_r_min_m": 2.295826,
+        "a1_out_monotonas": "31/32 (OUT14 roza cara interior en cuadro 47)",
+        "a3_quat_max_err_norma": 1.192e-07,
+        "a4_echo_cambios_sentido": 29,
+        "a4_gr_max_dx_final_m": 0.0,
+        "a4_gr_x_final_rango_m": [-1.0361, -0.4162],
+        "analogia_mecanica_explicita": true
+      },
+      "dictamen_cientifico_global": "NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO"
+    },
+    "gate_3_calidad_visual_y_zona_segura": {
+      "estado": "PASS",
+      "video_16x9_v4": {
+        "resolucion": "1920x1080",
+        "fps": "24/1",
+        "cuadros": 720,
+        "duracion_s": 30.0,
+        "capitulos": 5,
+        "tofu": 0,
+        "solapamientos": 0,
+        "recortes": 0,
+        "cifra_cero_alineada": true
+      },
+      "reel_9x16_hzv": {
+        "resolucion": "1080x1920",
+        "fps": "24/1",
+        "cuadros": 720,
+        "duracion_s": 30.0,
+        "capitulos": 5,
+        "zona_segura_exigida": [56, 220, 930, 1560],
+        "envolvente_720_cuadros": [56, 222, 930, 1546],
+        "verificacion_visual_astra": {
+          "x_max": 928,
+          "y_min": 223,
+          "y_max": 1543
+        },
+        "tofu": 0,
+        "solapamientos": 0,
+        "recortes": 0,
+        "cifra_cero_alineada": true
+      }
+    },
+    "gate_4_hzv_y_metadatos_paquete": {
+      "estado": "PASS",
+      "hzv_version": "2.0.0",
+      "hzv_license": "Apache-2.0",
+      "compresion_con_perdida": true,
+      "master_vs_mezzanine_psnr_avg_db": 45.072779,
+      "master_vs_mezzanine_psnr_calc_diff_db": 1.1e-07,
+      "master_vs_mezzanine_ssim_all": 0.996273,
+      "estres_1p8mbps_delta_psnr_avg_db": -3.6885,
+      "estres_1p8mbps_delta_ssim_all": -0.002244,
+      "hzv_archivo_crc32_ok": true,
+      "hzv_ratio_vs_raw_yuv": 574.84,
+      "hzv_ratio_vs_mezzanine": 5.651,
+      "correcciones_fase_a_paquete": "7/7 verificadas",
+      "correcciones_fase_b_videos": "6/6 cerradas (8/8 checks PASS)"
+    }
+  },
+  "entregables_verificados_sha256": {
+    "video/VIDA-Pathfinder-Quantum-30s.mp4": {
+      "bytes": 13022790,
+      "sha256": "3116e29897d6bbf2157c5ca3883bd1d2f86d5d95f59215c5d827814d833fe7ef"
+    },
+    "video/VIDA-Pathfinder-Quantum-30s.srt": {
+      "bytes": 644,
+      "sha256": "84d246a87f8d30eee2b8aced2a6c68cc89972ffbb07e562c9d7fdd1608296b8c"
+    },
+    "figuras/hoja_contacto_video_30s.png": {
+      "bytes": 1272482,
+      "sha256": "ae002ca250e9a7a1ea4aa141bcebedff93fae85820e25d28e3dbb363ade9bd56"
+    },
+    "metodo/render_video_30s_v4_astra.py": {
+      "bytes": 63186,
+      "sha256": "8402296edf4b35c97751086485a2c3622e834de07336be1d6d65e50470c68f21"
+    },
+    "resultados/ACTA_DOUBLE_CHECK_ASTRA63.md": {
+      "bytes": 17471,
+      "sha256": "73f156a9dc11e756b0a884342f21f46e18ff90abc242e46f814695651ac84c0f"
+    },
+    "video/VIDA-Pathfinder-Quantum-30s-Reel-9x16-HZV-Master.mp4": {
+      "bytes": 20094548,
+      "sha256": "d9b67d57c9541f02e521d9387d3a3ab3142762c2ea2158d157a7a7aebb8e1cbc"
+    },
+    "video/VIDA-Pathfinder-Quantum-30s-Reel-9x16.srt": {
+      "bytes": 925,
+      "sha256": "8b6d3454d2df01b178856bfc0e0e6c422b9306b12c5b1ec66e807dfa14348ee5"
+    },
+    "figuras/hoja_contacto_reel_9x16.png": {
+      "bytes": 2330995,
+      "sha256": "d753794e09b13b91aee66a4128836ed61dd7d97b36715ffe27643fbfdac11cd4"
+    },
+    "metodo/render_reel_9x16_astra.py": {
+      "bytes": 62246,
+      "sha256": "97df36a59d85c7ef807b8d0be9970ae0f3db85e00c8696ad93322f36beec4603"
+    },
+    "resultados/ACTA_REEL_ASTRA63.md": {
+      "bytes": 18415,
+      "sha256": "63640148c0d8cce69c753135fd838d1e92ca691c83d796c51589dc243a0efcc9"
+    },
+    "resultados/HZV_REEL_MASTER_AUDIT.json": {
+      "bytes": 5009,
+      "sha256": "e99fd4d5b6e54b49796afb880bafc1c31bc7e5e9b912f71ba1f61303a4923ea8"
+    }
+  }
+}

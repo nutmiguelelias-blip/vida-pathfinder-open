@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:06,000
+¿Qué huella dejaría un agujero blanco?
+Physika es una analogía mecánica ilustrativa.
+
+2
+00:00:06,000 --> 00:00:12,500
+0/127 cortes abruptos sostenidos.
+70/70 controles favorecen la demora geométrica.
+
+3
+00:00:12,500 --> 00:00:18,500
+GWTC: 339/339 con ρ < 1 y χ_crit ≥ 0,85.
+Otra muestra: 49/55 ráfagas con rayos X > 10³ s.
+
+4
+00:00:18,500 --> 00:00:24,500
+0/16 candidatos bilaterales. 10/16 medibles.
+Ecos inyectados: 8/8 en 5B y 5/8 fuertes en 5C.
+
+5
+00:00:24,500 --> 00:00:30,000
+42 hipótesis. 24 cumplen, 12 fallan, 4 indet. y 2 rev./corr.
+0 agujeros blancos confirmados.

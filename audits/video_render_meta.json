@@ -1,0 +1,13 @@
+{
+  "version": "v4",
+  "mp4": "VIDA-Pathfinder-Quantum-30s.mp4",
+  "bytes": 13022790,
+  "sha256": "3116e29897d6bbf2157c5ca3883bd1d2f86d5d95f59215c5d827814d833fe7ef",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 720,
+  "duration_s": 30.0,
+  "contact_sheet": "hoja_contacto_video_30s.png",
+  "s_per_frame": 0.12805
+}

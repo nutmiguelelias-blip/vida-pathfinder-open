@@ -1,0 +1,270 @@
+{
+  "utc": "2026-12-23T22:20:38.171072+00:00",
+  "estudio": "VIDA-Pathfinder-asimetria-konus-01",
+  "prediccion_externa_sha256": "8f32f2269d921f8b6d741dffccf4ef7869c115d905d8d5a41fd5c4fec48a6184",
+  "hipotesis_selladas_sha256": "5be4beac8395c809715dec73cdf55f1c49ce0ee45e62cf458746601fcb9c292c",
+  "veredictos": {
+    "H_AK_1_binaria_FK_auto": "FALLA_POTENCIA_BINARIA",
+    "H_AK_1_continua_AUC_gt_060": "CUMPLE",
+    "H_AK_1_S_no_supera_pico_origen": "CUMPLE",
+    "H_AK_2_FRED_ordinario_reproduce": "CUMPLE",
+    "H_AK_3_autopsia_GRB140521A": "CUMPLE_EXPLICACION_ORDINARIA",
+    "H_AK_4_consenso_367_y_Lean_6": "FALLA",
+    "identificacion_agujero_blanco": "INDETERMINADO"
+  },
+  "transferencias_reales": {
+    "Fermi_a_Konus_auto": {
+      "n_medibles": 70,
+      "a_pos_tardio": 0,
+      "n1_pos": 2,
+      "c_resto_tardio": 10,
+      "n0_resto": 68,
+      "tasa_pos": 0.0,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.65762
+      ],
+      "tasa_resto": 0.14705882352941177,
+      "tasa_resto_wilson95": [
+        0.081888,
+        0.249974
+      ],
+      "diff_pp": -14.705882352941178,
+      "fisher_bilateral_p": 1.0,
+      "auc_S": 0.695,
+      "auc_pico_origen": 0.8366666666666667
+    },
+    "Fermi_a_Konus_auto_K2_all22": {
+      "n_medibles": 67,
+      "a_pos_tardio": 0,
+      "n1_pos": 2,
+      "c_resto_tardio": 11,
+      "n0_resto": 65,
+      "tasa_pos": 0.0,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.65762
+      ],
+      "tasa_resto": 0.16923076923076924,
+      "tasa_resto_wilson95": [
+        0.097212,
+        0.278164
+      ],
+      "diff_pp": -16.923076923076923,
+      "fisher_bilateral_p": 1.0,
+      "auc_S": 0.6672077922077922,
+      "auc_pico_origen": 0.8181818181818182
+    },
+    "Fermi_a_Konus_proyectada": {
+      "n_medibles": 86,
+      "a_pos_tardio": 0,
+      "n1_pos": 2,
+      "c_resto_tardio": 2,
+      "n0_resto": 84,
+      "tasa_pos": 0.0,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.65762
+      ],
+      "tasa_resto": 0.023809523809523808,
+      "tasa_resto_wilson95": [
+        0.006554,
+        0.082714
+      ],
+      "diff_pp": -2.380952380952381,
+      "fisher_bilateral_p": 1.0,
+      "auc_S": 0.44642857142857145,
+      "auc_pico_origen": 0.5059523809523809
+    },
+    "Swift_a_Konus_auto": {
+      "n_medibles": 66,
+      "a_pos_tardio": 1,
+      "n1_pos": 3,
+      "c_resto_tardio": 8,
+      "n0_resto": 63,
+      "tasa_pos": 0.3333333333333333,
+      "tasa_pos_wilson95": [
+        0.061492,
+        0.79234
+      ],
+      "tasa_resto": 0.12698412698412698,
+      "tasa_resto_wilson95": [
+        0.065773,
+        0.23107
+      ],
+      "diff_pp": 20.634920634920633,
+      "fisher_bilateral_p": 0.360576923076923,
+      "auc_S": 0.7875243664717348,
+      "auc_pico_origen": 0.9181286549707602
+    },
+    "Swift_a_Konus_auto_K2_all22": {
+      "n_medibles": 61,
+      "a_pos_tardio": 1,
+      "n1_pos": 3,
+      "c_resto_tardio": 9,
+      "n0_resto": 58,
+      "tasa_pos": 0.3333333333333333,
+      "tasa_pos_wilson95": [
+        0.061492,
+        0.79234
+      ],
+      "tasa_resto": 0.15517241379310345,
+      "tasa_resto_wilson95": [
+        0.083845,
+        0.26934
+      ],
+      "diff_pp": 17.816091954022987,
+      "fisher_bilateral_p": 0.42136704640177824
+    },
+    "Swift_a_Konus_proyectada": {
+      "n_medibles": 78,
+      "a_pos_tardio": 1,
+      "n1_pos": 3,
+      "c_resto_tardio": 1,
+      "n0_resto": 75,
+      "tasa_pos": 0.3333333333333333,
+      "tasa_pos_wilson95": [
+        0.061492,
+        0.79234
+      ],
+      "tasa_resto": 0.013333333333333334,
+      "tasa_resto_wilson95": [
+        0.002358,
+        0.071734
+      ],
+      "diff_pp": 32.0,
+      "fisher_bilateral_p": 0.07592407592407593
+    },
+    "Fermi_a_Konus_auto_sin_D5": {
+      "n_medibles": 71,
+      "a_pos_tardio": 0,
+      "n1_pos": 2,
+      "c_resto_tardio": 10,
+      "n0_resto": 69,
+      "tasa_pos": 0.0,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.65762
+      ],
+      "tasa_resto": 0.14492753623188406,
+      "tasa_resto_wilson95": [
+        0.080671,
+        0.246635
+      ],
+      "diff_pp": -14.492753623188406,
+      "fisher_bilateral_p": 1.0
+    },
+    "Swift_a_Konus_auto_sin_D5": {
+      "n_medibles": 66,
+      "a_pos_tardio": 1,
+      "n1_pos": 3,
+      "c_resto_tardio": 8,
+      "n0_resto": 63,
+      "tasa_pos": 0.3333333333333333,
+      "tasa_pos_wilson95": [
+        0.061492,
+        0.79234
+      ],
+      "tasa_resto": 0.12698412698412698,
+      "tasa_resto_wilson95": [
+        0.065773,
+        0.23107
+      ],
+      "diff_pp": 20.634920634920633,
+      "fisher_bilateral_p": 0.360576923076923
+    },
+    "Fermi_a_Konus_solo_N_nuevo_triple": {
+      "n_medibles": 23,
+      "a_pos_tardio": 0,
+      "n1_pos": 0,
+      "c_resto_tardio": 3,
+      "n0_resto": 23,
+      "tasa_pos": null,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.0
+      ],
+      "tasa_resto": 0.13043478260869565,
+      "tasa_resto_wilson95": [
+        0.045377,
+        0.321275
+      ],
+      "diff_pp": null,
+      "fisher_bilateral_p": 1.0
+    },
+    "Fermi_a_Konus_solo_H_retrospectivo_64": {
+      "n_medibles": 47,
+      "a_pos_tardio": 0,
+      "n1_pos": 2,
+      "c_resto_tardio": 7,
+      "n0_resto": 45,
+      "tasa_pos": 0.0,
+      "tasa_pos_wilson95": [
+        0.0,
+        0.65762
+      ],
+      "tasa_resto": 0.15555555555555556,
+      "tasa_resto_wilson95": [
+        0.077454,
+        0.287839
+      ],
+      "diff_pp": -15.555555555555555,
+      "fisher_bilateral_p": 1.0
+    }
+  },
+  "cotas_cobertura_167": {
+    "n_total_catalogadas": 167,
+    "n_aptas_geometria_triple": 127,
+    "n_excluidas_cobertura_o_geometria": 40,
+    "n_medibles_FK_auto": 70,
+    "n_no_medibles_sobre_167": 97,
+    "n_forma_pos_en_A_aptas": 2,
+    "tasa_tardio_sobre_medibles": 0.14285714285714285,
+    "cota_inf_tardio_sobre_167": 0.059880239520958084,
+    "cota_sup_tardio_sobre_167": 0.6407185628742516
+  },
+  "clases_C_reales_127": {
+    "BAJA_SNR_INDETERMINADO": 50,
+    "TEMPRANO_O_MEDIO_MEDIBLE": 65,
+    "TARDIO_MEDIBLE": 10,
+    "BORDE_TRUNCADO_INDETERMINADO": 1,
+    "SIN_COBERTURA_VALIDA": 1
+  },
+  "clases_C_reales_127_K2_all22": {
+    "BAJA_SNR_INDETERMINADO": 56,
+    "TEMPRANO_O_MEDIO_MEDIBLE": 57,
+    "TARDIO_MEDIBLE": 12,
+    "BORDE_TRUNCADO_INDETERMINADO": 1,
+    "SIN_COBERTURA_VALIDA": 1
+  },
+  "banco_fred_sintetico_resumen": {
+    "n": 240,
+    "diff_pp": 75.56410256410257,
+    "fisher_p": 2.6252153295164394e-23,
+    "auc_S": 0.9926814988290398,
+    "auc_pico_origen": 0.9936572989851679,
+    "K2_all22_diff_pp": 76.92307692307692,
+    "K2_all22_fisher_p": 2.081296768080814e-24
+  },
+  "consenso_K1_K2_resumen": {
+    "n_tokens": 367,
+    "consenso_total_ambas": 354,
+    "consenso_autonoma": 355,
+    "consenso_proyectada": 365,
+    "consenso_flag_artefacto": 367,
+    "none_to_zero": 0,
+    "max_diff_mas32ms_abs": 4.440892098500626e-16,
+    "verificacion_parametrizacion_fondo": {
+      "n_tokens": 367,
+      "K1_vs_central18_auto": 367,
+      "K1_vs_central18_proj": 367,
+      "K2_vs_all22_auto": 367,
+      "K2_vs_all22_proj": 367,
+      "nota": "K1 pre-registró residuos sobre los 18 bloques centrales recortados (central18); K2 pre-registró residuos sobre los 22 bloques completos (all22, idéntico a medida.py). 0 discrepancias de parseo JSON vs Text2 crudo."
+    }
+  },
+  "lean_auditoria": {
+    "ok": true,
+    "n_teoremas": 6
+  }
+}

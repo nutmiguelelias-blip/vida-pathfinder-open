@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4"
+message: "If you audit, replicate, or cite these null bounds, blind-box protocols, or Lean 4 theorems, please cite this release. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE); third-party components retain their own licenses."
+type: software
+authors:
+  - family-names: "Flores"
+    given-names: "Miguel Elías"
+    affiliation: "Independent amateur researcher, Mexico"
+license-url: "https://github.com/the-shop/mitnc/blob/main/LICENSE"
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords:
+  - gamma-ray-bursts
+  - gravitational-waves
+  - lean4
+  - formal-verification
+  - reproducibility
+  - null-results
+  - earth-occultation
+  - post-horizon-echoes
