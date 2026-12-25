@@ -1,17 +1,17 @@
 # Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603128.svg)](https://doi.org/10.5281/zenodo.25603128) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422) [![License](https://img.shields.io/badge/License-MITNC--1.0-amber)](LICENSE)
+[![DOI v1.0.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25606988.svg)](https://doi.org/10.5281/zenodo.25606988) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422) [![License](https://img.shields.io/badge/License-MITNC--1.0-amber)](LICENSE)
 
 **Observational Tests and Formal Verification in Lean 4 [43,44] (`VIDA Pathfinder & Quantum`, `v1.0.1` — Series Anchor Vol. 19)**
 
 **Author:** Miguel Elías Flores — Independent amateur researcher, Mexico ([ORCID: 0009-0006-6405-8422](https://orcid.org/0009-0006-6405-8422))  
 **Lead visual paper (4 pages, Dual-Layer):** [`00-Paper-Vol-19-vida-pathfinder-open.pdf`](00-Paper-Vol-19-vida-pathfinder-open.pdf)  
-**Zenodo `v1.0.0` Archive DOI:** [`10.5281/zenodo.25603128`](https://doi.org/10.5281/zenodo.25603128) | **Concept DOI (all versions):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)  
+**Zenodo `v1.0.1` DOI:** [`10.5281/zenodo.25606988`](https://doi.org/10.5281/zenodo.25606988) | **Concept DOI (all versions):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)\
 **Global verdict:** `NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO` (**0 confirmed white-hole candidates**)  
 **License (original work):** `LicenseRef-MITNC-1.0` (see [`LICENSE`](LICENSE) and [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md))  
 **Spanish guide:** [GUIA-ES.md](GUIA-ES.md)
 
-> **Version History (`v1.0.0` → `v1.0.1`):** `v1.0.0` was archived as Zenodo record `25603128` (Git tag pinned to commit `2caf491b`).
+> **Version History (`v1.0.0` → `v1.0.1`):** `v1.0.0` was archived as Zenodo record [`25603128`](https://doi.org/10.5281/zenodo.25603128) (Git tag pinned to commit `2caf491b`).
 > `v1.0.1` is a scholarly citation edition adding the 4-page Dual-Layer lead paper PDF, inline scholarly citations `[1–47]`,
 > and a 100%-external categorized bibliography (`0` self-citations) to `README.md`, `GUIA-ES.md`, `.zenodo.json`, and `CITATION.cff`.
 > **No Lean 4 proofs, scientific code, datasets, audit logs, or MP4 binaries were modified.**
@@ -180,7 +180,7 @@ Additional open-source runtime dependencies (`NumPy`, `SciPy`, `FFmpeg`, `Physik
 
 ## How to Cite (APA & BibTeX)
 
-**APA:** Flores, M. E. (2026). *Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4* (Version 1.0.1) [Preprint / Software]. Zenodo / V.I.D.A. Open Science Series, Vol. 19 (Series Anchor). https://doi.org/10.5281/zenodo.25603127 (v1.0.0 archive: https://doi.org/10.5281/zenodo.25603128). ORCID: https://orcid.org/0009-0006-6405-8422
+**APA:** Flores, M. E. (2026). *Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25606988
 
 ```bibtex
 @misc{flores_2026_vida_pathfinder_open_v19,
@@ -190,8 +190,8 @@ Additional open-source runtime dependencies (`NumPy`, `SciPy`, `FFmpeg`, `Physik
   version      = {1.0.1},
   publisher    = {Zenodo},
   howpublished = {Zenodo preprint and reproducible open archive (V.I.D.A. Open Science Series, Vol. 19)},
-  doi          = {10.5281/zenodo.25603127},
-  note         = {Concept DOI (resolves to latest version); v1.0.0 archive DOI: 10.5281/zenodo.25603128; ORCID: 0009-0006-6405-8422; License: MIT + NO CLAUDE (LicenseRef-MITNC-1.0)},
-  url          = {https://doi.org/10.5281/zenodo.25603127}
+  doi          = {10.5281/zenodo.25606988},
+  note         = {ORCID: 0009-0006-6405-8422; License: MIT + NO CLAUDE (LicenseRef-MITNC-1.0)},
+  url          = {https://doi.org/10.5281/zenodo.25606988}
 }
 ```

@@ -1,17 +1,17 @@
 # Búsqueda de cortes abruptos en ráfagas gamma y ecos en ondas gravitacionales
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603128.svg)](https://doi.org/10.5281/zenodo.25603128) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422) [![License](https://img.shields.io/badge/License-MITNC--1.0-amber)](LICENSE)
+[![DOI v1.0.1](https://zenodo.org/badge/DOI/10.5281/zenodo.25606988.svg)](https://doi.org/10.5281/zenodo.25606988) [![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25603127-blue)](https://doi.org/10.5281/zenodo.25603127) [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6405--8422-A6CE39)](https://orcid.org/0009-0006-6405-8422) [![License](https://img.shields.io/badge/License-MITNC--1.0-amber)](LICENSE)
 
 **Pruebas observacionales y verificación formal en Lean 4 [43,44] (`VIDA Pathfinder & Quantum`, `v1.0.1` — Ancla de Serie Vol. 19)**
 
 **Autor:** Miguel Elías Flores — Investigador aficionado independiente, México ([ORCID: 0009-0006-6405-8422](https://orcid.org/0009-0006-6405-8422))  
 **Artículo visual principal (4 páginas, doble capa):** [`00-Paper-Vol-19-vida-pathfinder-open.pdf`](00-Paper-Vol-19-vida-pathfinder-open.pdf)  
-**DOI Zenodo `v1.0.0`:** [`10.5281/zenodo.25603128`](https://doi.org/10.5281/zenodo.25603128) | **DOI Conceptual (todas las versiones):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)  
+**DOI Zenodo `v1.0.1`:** [`10.5281/zenodo.25606988`](https://doi.org/10.5281/zenodo.25606988) | **DOI Conceptual (todas las versiones):** [`10.5281/zenodo.25603127`](https://doi.org/10.5281/zenodo.25603127)\
 **Veredicto global:** `NO_EVIDENCIA_DE_AGUJERO_BLANCO_INDETERMINADO` (**0 candidatos confirmados**)  
 **Guía en inglés:** [README.md](README.md)
 
 ## Nota de versión (`v1.0.0` → `v1.0.1`)
-`v1.0.0` permanece archivada en Zenodo (registro `25603128`, commit `2caf491b`). La edición `v1.0.1` añade el artículo visual de 4 páginas `00-Paper-Vol-19-vida-pathfinder-open.pdf`, citas académicas en línea `[1–47]` y la bibliografía externa categorizada (`0` autocitas) sin alterar pruebas Lean 4, código científico, tablas, auditorías ni videos.
+`v1.0.0` permanece archivada en Zenodo (registro [`25603128`](https://doi.org/10.5281/zenodo.25603128), commit `2caf491b`). La edición `v1.0.1` añade el artículo visual de 4 páginas `00-Paper-Vol-19-vida-pathfinder-open.pdf`, citas académicas en línea `[1–47]` y la bibliografía externa categorizada (`0` autocitas) sin alterar pruebas Lean 4, código científico, tablas, auditorías ni videos.
 
 ## Qué contiene este paquete abierto
 - **19 módulos Lean 4 (`v4.37.0-rc1`) [43] + Mathlib [44]** con **168 declaraciones auditadas + 3 ejemplos (`0 sorryAx`)** y sus registros `#print axioms` (`--compile-lean` recompila en vivo `13/19` módulos = `97/168` declaraciones catalogadas + `3` ejemplos; los `19/19` tienen registros archivados). Incluyen álgebra formal de métricas Vaidya [21], Kerr [22], cota de área de Hawking [23], horizontes de Hayward [24], no-señalización y desigualdad de Bell [38,39].
@@ -100,7 +100,7 @@ python -B tools/verify_open_package.py
 
 ## Cómo citar (APA y BibTeX)
 
-**APA:** Flores, M. E. (2026). *Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4* (Version 1.0.1) [Preprint / Software]. Zenodo / V.I.D.A. Open Science Series, Vol. 19. https://doi.org/10.5281/zenodo.25603127 (archivo v1.0.0: https://doi.org/10.5281/zenodo.25603128). ORCID: https://orcid.org/0009-0006-6405-8422
+**APA:** Flores, M. E. (2026). *Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25606988
 
 ```bibtex
 @misc{flores_2026_vida_pathfinder_open_v19,
@@ -110,8 +110,8 @@ python -B tools/verify_open_package.py
   version      = {1.0.1},
   publisher    = {Zenodo},
   howpublished = {Zenodo preprint and reproducible open archive (V.I.D.A. Open Science Series, Vol. 19)},
-  doi          = {10.5281/zenodo.25603127},
-  note         = {Concept DOI (resolves to latest version); v1.0.0 archive DOI: 10.5281/zenodo.25603128; ORCID: 0009-0006-6405-8422; License: MIT + NO CLAUDE (LicenseRef-MITNC-1.0)},
-  url          = {https://doi.org/10.5281/zenodo.25603127}
+  doi          = {10.5281/zenodo.25606988},
+  note         = {ORCID: 0009-0006-6405-8422; License: MIT + NO CLAUDE (LicenseRef-MITNC-1.0)},
+  url          = {https://doi.org/10.5281/zenodo.25606988}
 }
 ```

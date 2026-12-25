@@ -7,10 +7,11 @@ authors:
     given-names: "Miguel Elías"
     orcid: "https://orcid.org/0009-0006-6405-8422"
     affiliation: "Independent amateur researcher, Mexico"
+doi: "10.5281/zenodo.25606988"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25603128"
-    description: "Zenodo v1.0.0 release archive"
+    value: "10.5281/zenodo.25606988"
+    description: "Zenodo v1.0.1 release archive"
   - type: doi
     value: "10.5281/zenodo.25603127"
     description: "Zenodo concept DOI for all versions"
